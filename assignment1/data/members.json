@@ -1,0 +1,66 @@
+[
+  {
+    "_id": "M001",
+    "name": "Aarav Mehta",
+    "email": "aarav.m@example.com",
+    "membershipType": "Student",
+    "joinDate": "2025-01-12",
+    "active": true
+  },
+  {
+    "_id": "M002",
+    "name": "Diya Sharma",
+    "email": "diya.s@example.com",
+    "membershipType": "Student",
+    "joinDate": "2025-02-03",
+    "active": true
+  },
+  {
+    "_id": "M003",
+    "name": "Kabir Rao",
+    "email": "kabir.r@example.com",
+    "membershipType": "Faculty",
+    "joinDate": "2024-08-18",
+    "active": true
+  },
+  {
+    "_id": "M004",
+    "name": "Isha Verma",
+    "email": "isha.v@example.com",
+    "membershipType": "Student",
+    "joinDate": "2025-03-21",
+    "active": true
+  },
+  {
+    "_id": "M005",
+    "name": "Rohan Gupta",
+    "email": "rohan.g@example.com",
+    "membershipType": "Student",
+    "joinDate": "2025-04-11",
+    "active": false
+  },
+  {
+    "_id": "M006",
+    "name": "Ananya Nair",
+    "email": "ananya.n@example.com",
+    "membershipType": "Faculty",
+    "joinDate": "2024-09-02",
+    "active": true
+  },
+  {
+    "_id": "M007",
+    "name": "Vihaan Singh",
+    "email": "vihaan.s@example.com",
+    "membershipType": "Student",
+    "joinDate": "2025-05-14",
+    "active": true
+  },
+  {
+    "_id": "M008",
+    "name": "Meera Joshi",
+    "email": "meera.j@example.com",
+    "membershipType": "Student",
+    "joinDate": "2025-06-01",
+    "active": true
+  }
+]

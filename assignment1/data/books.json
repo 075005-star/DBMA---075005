@@ -1,0 +1,58 @@
+[
+  {
+    "_id": "B001",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "genre": "Fiction",
+    "copies": 4
+  },
+  {
+    "_id": "B002",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "genre": "Self-help",
+    "copies": 3
+  },
+  {
+    "_id": "B003",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "genre": "Finance",
+    "copies": 2
+  },
+  {
+    "_id": "B004",
+    "title": "Wings of Fire",
+    "author": "A.P.J. Abdul Kalam",
+    "genre": "Biography",
+    "copies": 3
+  },
+  {
+    "_id": "B005",
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert Kiyosaki",
+    "genre": "Finance",
+    "copies": 2
+  },
+  {
+    "_id": "B006",
+    "title": "Ikigai",
+    "author": "Hector Garcia",
+    "genre": "Self-help",
+    "copies": 3
+  },
+  {
+    "_id": "B007",
+    "title": "Train to Pakistan",
+    "author": "Khushwant Singh",
+    "genre": "Fiction",
+    "copies": 2
+  },
+  {
+    "_id": "B008",
+    "title": "The India Story",
+    "author": "Bimal Jalan",
+    "genre": "Economics",
+    "copies": 2
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "_id": "L001",
+    "memberId": "M001",
+    "bookId": "B001",
+    "issueDate": "2025-07-01",
+    "returnDate": "2025-07-10"
+  },
+  {
+    "_id": "L002",
+    "memberId": "M002",
+    "bookId": "B002",
+    "issueDate": "2025-07-02",
+    "returnDate": "2025-07-14"
+  },
+  {
+    "_id": "L003",
+    "memberId": "M003",
+    "bookId": "B003",
+    "issueDate": "2025-07-03",
+    "returnDate": "2025-07-12"
+  },
+  {
+    "_id": "L004",
+    "memberId": "M004",
+    "bookId": "B004",
+    "issueDate": "2025-07-04",
+    "returnDate": "2025-07-18"
+  },
+  {
+    "_id": "L005",
+    "memberId": "M005",
+    "bookId": "B005",
+    "issueDate": "2025-07-05",
+    "returnDate": "2025-07-20"
+  },
+  {
+    "_id": "L006",
+    "memberId": "M006",
+    "bookId": "B006",
+    "issueDate": "2025-07-06",
+    "returnDate": "2025-07-15"
+  },
+  {
+    "_id": "L007",
+    "memberId": "M007",
+    "bookId": "B007",
+    "issueDate": "2025-07-07",
+    "returnDate": "2025-07-19"
+  },
+  {
+    "_id": "L008",
+    "memberId": "M008",
+    "bookId": "B008",
+    "issueDate": "2025-07-08",
+    "returnDate": "2025-07-16"
+  },
+  {
+    "_id": "L009",
+    "memberId": "M001",
+    "bookId": "B002",
+    "issueDate": "2025-07-15",
+    "returnDate": "2025-07-24"
+  },
+  {
+    "_id": "L010",
+    "memberId": "M002",
+    "bookId": "B003",
+    "issueDate": "2025-07-16",
+    "returnDate": "2025-07-28"
+  },
+  {
+    "_id": "L011",
+    "memberId": "M003",
+    "bookId": "B004",
+    "issueDate": "2025-07-17",
+    "returnDate": "2025-07-27"
+  },
+  {
+    "_id": "L012",
+    "memberId": "M004",
+    "bookId": "B005",
+    "issueDate": "2025-07-18",
+    "returnDate": "2025-07-30"
+  },
+  {
+    "_id": "L013",
+    "memberId": "M005",
+    "bookId": "B006",
+    "issueDate": "2025-07-19",
+    "returnDate": "2025-08-01"
+  },
+  {
+    "_id": "L014",
+    "memberId": "M006",
+    "bookId": "B007",
+    "issueDate": "2025-07-20",
+    "returnDate": "2025-07-29"
+  },
+  {
+    "_id": "L015",
+    "memberId": "M007",
+    "bookId": "B008",
+    "issueDate": "2025-07-21",
+    "returnDate": "2025-08-02"
+  },
+  {
+    "_id": "L016",
+    "memberId": "M008",
+    "bookId": "B001",
+    "issueDate": "2025-07-22",
+    "returnDate": "2025-08-04"
+  },
+  {
+    "_id": "L017",
+    "memberId": "M001",
+    "bookId": "B003",
+    "issueDate": "2025-08-01",
+    "returnDate": null
+  },
+  {
+    "_id": "L018",
+    "memberId": "M002",
+    "bookId": "B004",
+    "issueDate": "2025-08-02",
+    "returnDate": null
+  },
+  {
+    "_id": "L019",
+    "memberId": "M003",
+    "bookId": "B005",
+    "issueDate": "2025-08-03",
+    "returnDate": null
+  },
+  {
+    "_id": "L020",
+    "memberId": "M004",
+    "bookId": "B006",
+    "issueDate": "2025-08-04",
+    "returnDate": null
+  },
+  {
+    "_id": "L021",
+    "memberId": "M005",
+    "bookId": "B007",
+    "issueDate": "2025-08-05",
+    "returnDate": null
+  },
+  {
+    "_id": "L022",
+    "memberId": "M006",
+    "bookId": "B008",
+    "issueDate": "2025-08-06",
+    "returnDate": null
+  },
+  {
+    "_id": "L023",
+    "memberId": "M007",
+    "bookId": "B001",
+    "issueDate": "2025-08-07",
+    "returnDate": null
+  },
+  {
+    "_id": "L024",
+    "memberId": "M008",
+    "bookId": "B002",
+    "issueDate": "2025-08-08",
+    "returnDate": null
+  },
+  {
+    "_id": "L005",
+    "memberId": "M005",
+    "bookId": "B005",
+    "issueDate": "2025-07-05",
+    "returnDate": "2025-07-20"
+  },
+  {
+    "_id": "L025",
+    "memberId": null,
+    "bookId": "B001",
+    "issueDate": "2025-08-09",
+    "returnDate": null
+  },
+  {
+    "_id": "L026",
+    "memberId": "M002",
+    "bookId": "B999",
+    "issueDate": "2025-08-10",
+    "returnDate": null
+  },
+  {
+    "_id": "L027",
+    "memberId": "M003",
+    "bookId": "B002",
+    "issueDate": "2025-08-11",
+    "returnDate": "2025-08-01"
+  }
+]

@@ -1,0 +1,277 @@
+[
+  {
+    "_id": "L001",
+    "memberId": "M001",
+    "bookId": "B001",
+    "issueDate": "2025-07-01",
+    "returnDate": "2025-07-10",
+    "bookSnapshot": {
+      "title": "The Alchemist",
+      "author": "Paulo Coelho"
+    }
+  },
+  {
+    "_id": "L002",
+    "memberId": "M002",
+    "bookId": "B002",
+    "issueDate": "2025-07-02",
+    "returnDate": "2025-07-14",
+    "bookSnapshot": {
+      "title": "Atomic Habits",
+      "author": "James Clear"
+    }
+  },
+  {
+    "_id": "L003",
+    "memberId": "M003",
+    "bookId": "B003",
+    "issueDate": "2025-07-03",
+    "returnDate": "2025-07-12",
+    "bookSnapshot": {
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel"
+    }
+  },
+  {
+    "_id": "L004",
+    "memberId": "M004",
+    "bookId": "B004",
+    "issueDate": "2025-07-04",
+    "returnDate": "2025-07-18",
+    "bookSnapshot": {
+      "title": "Wings of Fire",
+      "author": "A.P.J. Abdul Kalam"
+    }
+  },
+  {
+    "_id": "L005",
+    "memberId": "M005",
+    "bookId": "B005",
+    "issueDate": "2025-07-05",
+    "returnDate": "2025-07-20",
+    "bookSnapshot": {
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki"
+    }
+  },
+  {
+    "_id": "L006",
+    "memberId": "M006",
+    "bookId": "B006",
+    "issueDate": "2025-07-06",
+    "returnDate": "2025-07-15",
+    "bookSnapshot": {
+      "title": "Ikigai",
+      "author": "Hector Garcia"
+    }
+  },
+  {
+    "_id": "L007",
+    "memberId": "M007",
+    "bookId": "B007",
+    "issueDate": "2025-07-07",
+    "returnDate": "2025-07-19",
+    "bookSnapshot": {
+      "title": "Train to Pakistan",
+      "author": "Khushwant Singh"
+    }
+  },
+  {
+    "_id": "L008",
+    "memberId": "M008",
+    "bookId": "B008",
+    "issueDate": "2025-07-08",
+    "returnDate": "2025-07-16",
+    "bookSnapshot": {
+      "title": "The India Story",
+      "author": "Bimal Jalan"
+    }
+  },
+  {
+    "_id": "L009",
+    "memberId": "M001",
+    "bookId": "B002",
+    "issueDate": "2025-07-15",
+    "returnDate": "2025-07-24",
+    "bookSnapshot": {
+      "title": "Atomic Habits",
+      "author": "James Clear"
+    }
+  },
+  {
+    "_id": "L010",
+    "memberId": "M002",
+    "bookId": "B003",
+    "issueDate": "2025-07-16",
+    "returnDate": "2025-07-28",
+    "bookSnapshot": {
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel"
+    }
+  },
+  {
+    "_id": "L011",
+    "memberId": "M003",
+    "bookId": "B004",
+    "issueDate": "2025-07-17",
+    "returnDate": "2025-07-27",
+    "bookSnapshot": {
+      "title": "Wings of Fire",
+      "author": "A.P.J. Abdul Kalam"
+    }
+  },
+  {
+    "_id": "L012",
+    "memberId": "M004",
+    "bookId": "B005",
+    "issueDate": "2025-07-18",
+    "returnDate": "2025-07-30",
+    "bookSnapshot": {
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki"
+    }
+  },
+  {
+    "_id": "L013",
+    "memberId": "M005",
+    "bookId": "B006",
+    "issueDate": "2025-07-19",
+    "returnDate": "2025-08-01",
+    "bookSnapshot": {
+      "title": "Ikigai",
+      "author": "Hector Garcia"
+    }
+  },
+  {
+    "_id": "L014",
+    "memberId": "M006",
+    "bookId": "B007",
+    "issueDate": "2025-07-20",
+    "returnDate": "2025-07-29",
+    "bookSnapshot": {
+      "title": "Train to Pakistan",
+      "author": "Khushwant Singh"
+    }
+  },
+  {
+    "_id": "L015",
+    "memberId": "M007",
+    "bookId": "B008",
+    "issueDate": "2025-07-21",
+    "returnDate": "2025-08-02",
+    "bookSnapshot": {
+      "title": "The India Story",
+      "author": "Bimal Jalan"
+    }
+  },
+  {
+    "_id": "L016",
+    "memberId": "M008",
+    "bookId": "B001",
+    "issueDate": "2025-07-22",
+    "returnDate": "2025-08-04",
+    "bookSnapshot": {
+      "title": "The Alchemist",
+      "author": "Paulo Coelho"
+    }
+  },
+  {
+    "_id": "L017",
+    "memberId": "M001",
+    "bookId": "B003",
+    "issueDate": "2025-08-01",
+    "returnDate": null,
+    "bookSnapshot": {
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel"
+    }
+  },
+  {
+    "_id": "L018",
+    "memberId": "M002",
+    "bookId": "B004",
+    "issueDate": "2025-08-02",
+    "returnDate": null,
+    "bookSnapshot": {
+      "title": "Wings of Fire",
+      "author": "A.P.J. Abdul Kalam"
+    }
+  },
+  {
+    "_id": "L019",
+    "memberId": "M003",
+    "bookId": "B005",
+    "issueDate": "2025-08-03",
+    "returnDate": null,
+    "bookSnapshot": {
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki"
+    }
+  },
+  {
+    "_id": "L020",
+    "memberId": "M004",
+    "bookId": "B006",
+    "issueDate": "2025-08-04",
+    "returnDate": null,
+    "bookSnapshot": {
+      "title": "Ikigai",
+      "author": "Hector Garcia"
+    }
+  },
+  {
+    "_id": "L021",
+    "memberId": "M005",
+    "bookId": "B007",
+    "issueDate": "2025-08-05",
+    "returnDate": null,
+    "bookSnapshot": {
+      "title": "Train to Pakistan",
+      "author": "Khushwant Singh"
+    }
+  },
+  {
+    "_id": "L022",
+    "memberId": "M006",
+    "bookId": "B008",
+    "issueDate": "2025-08-06",
+    "returnDate": null,
+    "bookSnapshot": {
+      "title": "The India Story",
+      "author": "Bimal Jalan"
+    }
+  },
+  {
+    "_id": "L023",
+    "memberId": "M007",
+    "bookId": "B001",
+    "issueDate": "2025-08-07",
+    "returnDate": null,
+    "bookSnapshot": {
+      "title": "The Alchemist",
+      "author": "Paulo Coelho"
+    }
+  },
+  {
+    "_id": "L024",
+    "memberId": "M008",
+    "bookId": "B002",
+    "issueDate": "2025-08-08",
+    "returnDate": null,
+    "bookSnapshot": {
+      "title": "Atomic Habits",
+      "author": "James Clear"
+    }
+  },
+  {
+    "_id": "L027",
+    "memberId": "M003",
+    "bookId": "B002",
+    "issueDate": "2025-08-11",
+    "returnDate": null,
+    "bookSnapshot": {
+      "title": "Atomic Habits",
+      "author": "James Clear"
+    }
+  }
+]

@@ -1,0 +1,25 @@
+Cleaned orders: 60
+Completed: 56
+Cancelled: 4
+Total completed sales: GBP 82756.00
+
+PROBLEM 1 - Category sales
+Accessories: 115 units; GBP 46525.00
+Home: 83 units; GBP 26757.00
+Stationery: 83 units; GBP 9474.00
+
+PROBLEM 2 - Repeat customers
+C001: 7 completed orders; GBP 11849.00
+C002: 7 completed orders; GBP 9984.00
+C004: 6 completed orders; GBP 8935.50
+C005: 5 completed orders; GBP 5820.00
+C009: 4 completed orders; GBP 6452.00
+C012: 4 completed orders; GBP 5652.50
+C011: 4 completed orders; GBP 5402.50
+C010: 4 completed orders; GBP 5336.50
+C003: 3 completed orders; GBP 4926.00
+C008: 3 completed orders; GBP 4612.00
+C013: 2 completed orders; GBP 5532.00
+C014: 2 completed orders; GBP 3727.00
+C006: 2 completed orders; GBP 3100.50
+C015: 2 completed orders; GBP 594.00
